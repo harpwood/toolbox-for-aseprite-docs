@@ -1,0 +1,24 @@
+# GitHub Pages site for "ToolBox for Aseprite" (documentation only, no source code).
+# Theme: Just the Docs, loaded as a remote theme (supported by GitHub Pages).
+title: ToolBox for Aseprite
+description: Floating panels for drawing in Aseprite with a pen, without a keyboard, in Advanced Mode.
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+heading_anchors: true
+
+# Links used across the pages.
+itch_url: "https://harpwood.itch.io/toolbox-for-aseprite"
+lite_url: "https://harpwood.itch.io/toolbox-lite-for-aseprite"
+support_url: "https://harpwood.itch.io/toolbox-for-aseprite"   # comments section of the itch.io page
+docs_version: "0.3.1 beta"
+
+aux_links:
+  "Get ToolBox on itch.io": "https://harpwood.itch.io/toolbox-for-aseprite"
+
+footer_content: "ToolBox for Aseprite and this documentation © 2026 Harpwood Studio. All rights reserved. Aseprite is a trademark of its owner; ToolBox is an independent add-on, not made or endorsed by the makers of Aseprite."
+
+exclude:
+  - README.md
