@@ -9,6 +9,21 @@ plugins:
 search_enabled: true
 heading_anchors: true
 
+# Color scheme: "toolbox" (colors from the itch.io page, in _sass/color_schemes/toolbox.scss), "light" or "dark"
+color_scheme: toolbox
+
+# Boxes for {: .note }, {: .important } and {: .warning } in the pages
+callouts:
+  note:
+    title: Note
+    color: blue
+  important:
+    title: Important
+    color: yellow
+  warning:
+    title: Warning
+    color: red
+
 # Links used across the pages.
 itch_url: "https://harpwood.itch.io/toolbox-for-aseprite"
 lite_url: "https://harpwood.itch.io/toolbox-lite-for-aseprite"
