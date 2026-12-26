@@ -31,8 +31,8 @@ once, so your items and buttons are kept.
 
 ### Coming from ToolBox Lite
 
-If ToolBox finds settings from [ToolBox Lite](https://harpwood.itch.io/toolbox-lite-for-aseprite), it asks whether to
-import them, just before the first panel opens:
+<!-- When the ToolBox Lite itch.io page opens, link "ToolBox Lite" again: https://harpwood.itch.io/toolbox-lite-for-aseprite -->
+If ToolBox finds settings from ToolBox Lite, it asks whether to import them, just before the first panel opens:
 
 - **Import** replaces your current ToolBox items, buttons and window positions with the
   ones from ToolBox Lite. You are not asked again (unless you use [Reset All](#reset-all)).

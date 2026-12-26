@@ -28,7 +28,7 @@ callouts:
 itch_url: "https://harpwood.itch.io/toolbox-for-aseprite"
 lite_url: "https://harpwood.itch.io/toolbox-lite-for-aseprite"
 support_url: "https://harpwood.itch.io/toolbox-for-aseprite"   # comments section of the itch.io page
-docs_version: "0.3.1 beta"
+docs_version: "0.7.0 Early Access"
 
 aux_links:
   "Get ToolBox on itch.io": "https://harpwood.itch.io/toolbox-for-aseprite"

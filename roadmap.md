@@ -5,11 +5,11 @@ nav_order: 10
 
 # Roadmap
 
-ToolBox will launch in Early Access. Everyone who has ToolBox gets all future updates.
+ToolBox is in Early Access. Everyone who has ToolBox gets all future updates.
 
 | Version | What it brings |
 |---|---|
-| **v0.7 Early Access** (first public release) | Tools, Synced Palette, My Shortcuts and the Invoker in a single `.aseprite-extension` file. |
+| **v0.7 Early Access** (now) | Tools, Synced Palette, My Shortcuts and the Invoker in a single `.aseprite-extension` file. |
 | **v0.8 Mixer** | A color-mixing scratchpad with its own paint canvas, undo, color banks (import, export, apply) and live Blend and Hue-Shifted Ramp generators. |
 | **v0.9 Saved Workspaces** | Save and switch panel layouts (Essentials, Animation, Shading...), each with its own My Shortcuts set. |
 | **v1.0 Leaving Early Access** | Polish, docs and fixes from your feedback. |
