@@ -111,6 +111,7 @@ the action's name.
 | Move | Picks the Move tool |
 | New | File > New... |
 | New Frame | New frame |
+| New Group | New layer group (Layer > New... > New Group) |
 | New Layer | New layer |
 | New Palette from Sprite | Opens Aseprite's dialog to create a palette from the sprite's colors |
 | Next Frame / Prev Frame | Goes to the next / previous frame |

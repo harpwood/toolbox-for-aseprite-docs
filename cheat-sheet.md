@@ -98,7 +98,7 @@ Looking for something like *Flip*, *Rotate*, *Zoom 100%* or a tool? Those are in
 | Layer > Flatten | `FlattenLayers` |  | *Flatten Visible* uses options and is not the same. |
 | Layer > Lock Layers | `LayerLock` |  |  |
 | Layer > Merge Down | `MergeDownLayer` |  |  |
-| Layer > New... > New Layer | `NewLayer` | `Shift+N` | The other *Layer > New...* items use options and are not the same. |
+| Layer > New... > New Layer | `NewLayer` | `Shift+N` | The other *Layer > New...* items use options and are not the same. For a group, use **New Group** in the My Shortcuts catalog. |
 | Layer > Open Group | `OpenGroup` | `Shift+E` |  |
 | Layer > Properties... | `LayerProperties` | `Shift+P` |  |
 | Layer > Visible | `LayerVisibility` | `Shift+X` |  |
@@ -184,7 +184,7 @@ Looking for something like *Flip*, *Rotate*, *Zoom 100%* or a tool? Those are in
 | Layer right-click menu > Duplicate | `DuplicateLayer` |  |  |
 | Layer right-click menu > Flatten | `FlattenLayers` |  | *Flatten Visible* uses options and is not the same. |
 | Layer right-click menu > Merge Down | `MergeDownLayer` |  |  |
-| Layer right-click menu > New... > New Layer | `NewLayer` | `Shift+N` | The other *Layer > New...* items use options and are not the same. |
+| Layer right-click menu > New... > New Layer | `NewLayer` | `Shift+N` | The other *Layer > New...* items use options and are not the same. For a group, use **New Group** in the My Shortcuts catalog. |
 | Layer right-click menu > Properties... | `LayerProperties` | `Shift+P` |  |
 | New frame menu > New Frame | `NewFrame` | `Alt+N` | *New Empty Frame* and *Duplicate Cel(s)* use options and are not the same. |
 | Palette options menu > Edit Palette | `PaletteEditor` | `A` |  |

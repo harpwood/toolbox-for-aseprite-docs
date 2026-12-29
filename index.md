@@ -10,7 +10,7 @@ Aseprite's **Advanced Mode**.
 {: .fs-6 .fw-300 }
 
 {: .note }
-ToolBox is in **Early Access**. These pages describe version 0.7.0.
+ToolBox is in **Early Access**. These pages describe version 0.7.1.
 
 ## What it is
 
